@@ -1,0 +1,52 @@
+:root {
+  /* Surfaces & Backgrounds */
+  --bg-hero-canvas: #FAFAFA;
+  --bg-page: #FFFFFF;
+  --bg-card: #FFFFFF;
+  --bg-social-btn: #FAFAF8;
+  --bg-email-chip: #F1F0EC;
+  --bg-sidebar: #F5F6F9;
+  --bg-hero-dark: #18171D;
+  --bg-pill-suggestion: #F4F4F7;
+  --bg-media-placeholder: #D9D9D9;
+  --backdrop-scrim: rgba(0, 0, 0, 0.4);
+
+  /* Text & Ink */
+  --text-primary: #18171D;
+  --text-primary-alt: #353241;
+  --text-secondary: #686570;
+  --text-placeholder: #919199;
+  --text-disabled: #9A9AA1;
+  --text-on-dark: #FFFFFF;
+
+  /* Brand & Selectable Themes */
+  --brand-primary: #592EFF;
+  --theme-charcoal: #000100;
+  --theme-orange: #FF4D00;
+  --theme-red: #E9281F;
+
+  /* Interactive & Borders */
+  --btn-primary-active: #18171D;
+  --btn-brand-active: #592EFF;
+  --btn-primary-disabled: #E5E5E8;
+  --btn-blocked-muted: #8A8A94;
+  --btn-lofi-primary: #4D4D4D;
+  --border-default: #E2E0E6;
+  --border-selected: #17171C;
+  --divider-subtle: #F0EEEB;
+  --border-sidebar: #E2E0E6;
+
+  /* Semantic Status */
+  --color-error: #DB332E;
+  --color-destructive-live: #D94848;
+  --color-badge-alert: #E5484D;
+  --color-success: #1A9E58;
+  --bg-pill-green: #EAFAF0;
+  --text-pill-green: #2E9260;
+  --bg-pill-live: #FBE8E8;
+  --bg-warning: #FFF4E5;
+  --text-warning: #B06810;
+
+  /* Typography */
+  --font-sans: 'Geist', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+}

@@ -1,0 +1,44 @@
+@import "tailwindcss";
+@import "./tokens.css";
+
+@layer base {
+  html,
+  body {
+    font-family: var(--font-sans);
+    color: var(--text-primary);
+    background-color: var(--bg-page);
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  button:not(:disabled),
+  a[href],
+  [role="button"] {
+    cursor: pointer;
+  }
+}
+
+/* Modal & popover elevation matching Figma soft ambient drop shadow */
+.shadow-figma-modal {
+  box-shadow: 0 12px 40px -8px rgba(24, 23, 29, 0.12), 0 2px 8px rgba(24, 23, 29, 0.04);
+}
+
+.shadow-figma-popover {
+  box-shadow: 0 10px 30px -6px rgba(24, 23, 29, 0.16), 0 2px 8px rgba(24, 23, 29, 0.06);
+}
+
+.shadow-figma-toast {
+  box-shadow: 0 8px 24px -4px rgba(24, 23, 29, 0.2);
+}
+
+/* Circular checkerboard placeholder pattern matching 3a brand avatar */
+.bg-checkerboard {
+  background-color: #f3f3f5;
+  background-image:
+    linear-gradient(45deg, #e2e2e7 25%, transparent 25%),
+    linear-gradient(-45deg, #e2e2e7 25%, transparent 25%),
+    linear-gradient(45deg, transparent 75%, #e2e2e7 75%),
+    linear-gradient(-45deg, transparent 75%, #e2e2e7 75%);
+  background-size: 12px 12px;
+  background-position: 0 0, 0 6px, 6px -6px, -6px 0;
+}
